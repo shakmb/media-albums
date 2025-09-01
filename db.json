@@ -1,0 +1,37 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Myra"
+    }
+  ],
+  "albums": [
+    {
+      "id": "33d6",
+      "userId": "1",
+      "title": "Gorgeous Soft Shirt"
+    },
+    {
+      "id": "4b9b",
+      "userId": "1",
+      "title": "Handmade Concrete Ball"
+    }
+  ],
+  "photos": [
+    {
+      "id": "6310",
+      "albumId": "33d6",
+      "url": "https://picsum.photos/seed/0.9053199090740944/150/150"
+    },
+    {
+      "id": "72a6",
+      "albumId": "33d6",
+      "url": "https://picsum.photos/seed/0.2672033072819857/150/150"
+    },
+    {
+      "id": "2459",
+      "albumId": "33d6",
+      "url": "https://picsum.photos/seed/0.5091719153555325/150/150"
+    }
+  ]
+}
